@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sentiment Analysis | Review Classifier</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <!-- MAIN CONTAINER -->
+
+    <main class="container">
+
+        <!-- MAIN CARD -->
+
+        <section class="card">
+
+            <!-- PROJECT HEADER -->
+
+            <header>
+                <h1>Sentiment Analysis</h1>
+
+                <p>
+                    Analyze your product reviews using Machine Learning.
+                    Discover whether a review is Positive, Negative, or Neutral.
+                </p>
+            </header>
+
+
+            <!-- REVIEW FORM -->
+
+            <form method="POST">
+
+                <label for="review">Enter Your Product Review</label>
+
+                <textarea id="review" name="review" placeholder="Write your product review here..." rows="5"
+                    required>{{ review }}</textarea>
+
+                <br><br>
+
+                <button type="submit">
+                    Analyze Sentiment
+                </button>
+
+            </form>
+
+
+            <!-- PREDICTION RESULT -->
+
+            {% if prediction %}
+
+            <div class="result {{ prediction }}" aria-live="polite">
+                <h2>
+                    Predicted Sentiment: {{ prediction|capitalize }}
+                </h2>
+            </div>
+
+            {% endif %}
+
+            {% if error %}
+            <div class="error" role="alert">
+                {{ error }}
+            </div>
+            {% endif %}
+
+        </section>
+
+    </main>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="{{ url_for('static', filename='script.js') }}" defer></script>
+
+</body>
+
+</html>

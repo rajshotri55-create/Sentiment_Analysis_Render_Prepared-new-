@@ -1,0 +1,29 @@
+review,sentiment
+
+"Very bad product",negative
+"Product arrived yesterday",neutral
+"I love this phone",positive
+"Waste of money",negative
+"Excellent quality and great service",positive
+"Very disappointed with this purchase",negative
+"The product is okay",neutral
+"Fantastic experience",positive
+"Not worth buying",negative
+"This product is AMAZING!!!",positive
+"Absolutely love this product",positive
+"Best purchase I have ever made",positive
+"Works perfectly and looks amazing",positive
+"Very happy with the quality",positive
+"Highly recommend this product",positive
+"Terrible product and poor quality",negative
+"Completely disappointed with this item",negative
+"Stopped working after one day",negative
+"Very bad experience with this purchase",negative
+"Would never buy this again",negative
+"Product arrived on time",neutral
+"Packaging was normal",neutral
+"The product has basic features",neutral
+"Received the item today",neutral
+"Average product for its price",neutral
+"Does this phone support wireless charging?",neutral
+"Is this product available in different colours?",neutral
