@@ -24,12 +24,14 @@ vectorizer = joblib.load(os.path.join(BASE_DIR, "vectorizer.pkl"))
 
 # STEP 4: STOPWORDS AND STEMMING SETUP
 
+nltk.download("stopwords", quiet=True)
+nltk.download("punkt_tab", quiet=True)
+
 stop_words = set(stopwords.words("english"))
 
 stop_words = stop_words - {"not", "no", "nor", "very"}
 
 stemmer = PorterStemmer()
-
 
 # STEP 5: TEXT CLEANING FUNCTION
 
